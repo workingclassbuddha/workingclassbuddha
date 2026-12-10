@@ -15,13 +15,21 @@ I founded Constraint Dynamics to explore how systems can remain coherent under s
 
 **Golem** is the central research programme: geometric knowledge representation, persistent memory, explicit uncertainty and reproducible investigation. The wider ecosystem explores compute, agent trust and continuity. Its components are designed to work independently, with interoperability where it is useful.
 
-**Personal Mirror** provides private continuity and multi-agent coordination. **Constraint Native** is the commercial agent-security and governance product under development. Both remain independent projects, connected through documented interfaces.
+**Personal Mirror** provides private continuity and multi-agent coordination. **Constraint Native** is the agent-security and governance layer, now released as an open-source alpha. Both remain independent projects, connected through documented interfaces.
 
 ---
 
 ## Open projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/workingclassbuddha/constraint-native">Constraint Native</a></h3>
+      <p><strong>Agent firewall and proof recorder</strong> · Public alpha · New</p>
+      <p>Runs Claude Code, Codex and Hermes behind a local firewall: the agent works in a copy of the repo, inside a macOS sandbox, with every tool and MCP call checked against policy and every decision signed into a record you can verify offline. Linux runs policy-only for now, and the known limitations are published.</p>
+      <a href="https://github.com/workingclassbuddha/constraint-native">Explore the firewall →</a> &nbsp;·&nbsp; <a href="https://github.com/workingclassbuddha/constraint-native/blob/main/docs/assets/videos/constraint-native-explainer.mp4">Watch the 60-second explainer →</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/workingclassbuddha/open-compute-protocol">Open Compute Protocol</a></h3>
