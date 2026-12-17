@@ -4,14 +4,16 @@
 
 <h1 align="center">The Working Class Buddha</h1>
 
-<p align="center"><strong>Building local-first AI, governed computation and open research.</strong></p>
+<p align="center"><strong>What limits make possible.</strong></p>
 <p align="center">
   <a href="https://www.constraintdynamics.org/">Constraint Dynamics</a> &nbsp;·&nbsp;
   <a href="https://github.com/workingclassbuddha?tab=repositories">Repositories</a> &nbsp;·&nbsp;
   <a href="https://x.com/workingclassbud">Updates on X</a>
 </p>
 
-I founded Constraint Dynamics to explore how systems can remain coherent under spatial, temporal and energetic constraints. My work connects scientific investigation with practical tools for running, coordinating and governing AI on hardware people control.
+I build tools that let AI run on hardware you control, pick up where it left off, and leave a record you can check. Constraint Dynamics is where I test the bigger question: what do limits make possible?
+
+**Start here:** [Verify a signed agent receipt in five minutes](https://github.com/workingclassbuddha/constraint-native/blob/main/docs/first-proof.md). It uses two simulated requests and does not launch an agent.
 
 **Golem** is the central research programme: geometric knowledge representation, persistent memory, explicit uncertainty and reproducible investigation. The wider ecosystem explores compute, agent trust and continuity. Its components are designed to work independently, with interoperability where it is useful.
 
@@ -26,7 +28,7 @@ I founded Constraint Dynamics to explore how systems can remain coherent under s
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/workingclassbuddha/constraint-native">Constraint Native</a></h3>
       <p><strong>Agent firewall and proof recorder</strong> · Public alpha · New</p>
-      <p>Runs Claude Code, Codex and Hermes behind a local firewall: the agent works in a copy of the repo, inside a macOS sandbox, with every tool and MCP call checked against policy and every decision signed into a record you can verify offline. Linux runs policy-only for now, and the known limitations are published.</p>
+      <p>Runs supported coding agents in a copy of the repo. On macOS, an OS sandbox adds containment. Calls through the gateway are checked against policy and recorded in a signed proof you can verify offline. Linux runs in policy-only mode.</p>
       <a href="https://github.com/workingclassbuddha/constraint-native">Explore the firewall →</a> &nbsp;·&nbsp; <a href="https://github.com/workingclassbuddha/constraint-native/blob/main/docs/assets/videos/constraint-native-explainer.mp4">Watch the 60-second explainer →</a>
     </td>
   </tr>
